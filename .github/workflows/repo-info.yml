@@ -1,0 +1,20 @@
+name: Repository Info
+
+on: [push,workflow_dispatch]
+
+jobs:
+  repo-info:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Print Repository Name
+        run: echo ${{ github.repository }}
+
+      - name: Print Branch Name
+        run: echo ${{ github.ref_name }}
+
+      - name: Hello Message
+        run: echo "Hello from GitHub Actions"
