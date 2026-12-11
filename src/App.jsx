@@ -22,7 +22,7 @@ function App() {
             <div>
 
                 <h1>React useContext Example</h1>
-                <h2>adding one more commit 123</h2>
+                <P>dding one more commit 123</p>
 {/* 
                 <Header />
 
