@@ -20,7 +20,7 @@ function App() {
 
             <div>
 
-                <h1>React useContext Example 123</h1>
+                <h1>React useContext Example</h1>
 {/* 
                 <Header />
 
